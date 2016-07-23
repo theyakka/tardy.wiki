@@ -23,7 +23,8 @@ p.Prompt(tardy.SimplePrompt("What is your dog's name?", tardy.NotRequired, "Spot
 The `YesNoPrompt` allows you to specify a `message` and retrieve a `boolean` value in return. Entry is restricted to a variety of acceptable yes or no values. A `hint` parameter allows you to define a string to instruct the user how to answer (e.g. `"Y/n"`).
 
 ```go
-func YesNoPrompt(message string, hint string, required Optionality, defaultValue bool) Prompt
+func YesNoPrompt(message string, hint string, required Optionality, 
+  defaultValue bool) Prompt
 ```
 
 You can modify the `required` parameter to be `Required` or `NotRequired`. If it is `Required` then Tardy will re-prompt the user for entry. If it is `NotRequired` the value you set as the `defaultValue` will be used.
@@ -42,7 +43,8 @@ p.Prompt(tardy.YesNoPrompt("Do you like Vegemite?", "[just type 'yes']",
 The `SingleValuePrompt` allows you to specify a `message` and retrieve a `string` value in return. Entry is restricted to a variety of acceptable values as defined in the `values` parameter. A `hint` parameter allows you to define a string to instruct the user how to answer (e.g. `"[dog, cat, fish]"`).
 
 ```go
-func SingleValuePrompt(message string, hint string, values []string, required Optionality, defaultValue string) Prompt
+func SingleValuePrompt(message string, hint string, values []string, 
+  required Optionality, defaultValue string) Prompt
 ```
 
 You can modify the `required` parameter to be `Required` or `NotRequired`. If it is `Required` then Tardy will re-prompt the user for entry. If it is `NotRequired` the value you set as the `defaultValue` will be used.
