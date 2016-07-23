@@ -57,6 +57,13 @@ func (pmt *Prompter) Do(prompts ...Prompt) []map[string]interface{}
 
 This function will execute a series of `Prompt` instances sequentially. Each prompt will only appear after the previous `Prompt` has been fully satisfied (including retries). It will return a `map` of the returned values keyed on the `Message` value of each `Prompt`. 
 
+**Example**
+
+```go
+p.Do(question1, question2, question3)
+allValues := p.IndexedValues
+// do something with allValues
+```
 
 # Prompt
 
