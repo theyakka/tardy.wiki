@@ -25,6 +25,8 @@ Each `Prompter` instance will keep track of any value that is successfully evalu
 
 This is super helpful because you don't need to deal with any return values from the `Prompt` instance but you're totally free to do so.
 
+If at anytime you want to clear these values out, you can use the `ClearValues` function on the `Prompter`.
+
 ## Displaying Prompts
 
 Prompts can be displayed two ways: inline or as a group of prompts.
