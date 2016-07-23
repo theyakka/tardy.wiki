@@ -21,6 +21,27 @@ Property | Type | Description
 
 ## Displaying Prompts
 
+Prompts can be displayed two ways:
+
+```go
+func (pmt *Prompter) Prompt(prompt Prompt) (interface{}, Validity)
+```
+This function will display a single `Prompt` and return a value (as determined by the logic of the `Prompt`) and a `Validity` value (`IsValid` or `IsNotValid`). The validity of the return value is, again, determined by the `Prompt` logic.
+
+This function is great for showing single `Prompt` instances and for checking return values in order to create some kind of logic tree where the path is conditional on the value you entered.
+
+**Example**
+
+```go
+val, _ := p.Prompt(leftOrRightPrompt)
+if val == "left" {
+  // ask questions about 'left'
+} else {
+  // ask questions about 'right'
+}
+```
+
+
 
 
 
