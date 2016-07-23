@@ -11,7 +11,7 @@ The user sees a prompt asking `What is your name?:`, they enter their name and h
 
 # Whats Included?
 
-What can tardy do? Lots!
+Lots!
 
 - Simple, straightforward prompt mechanism
 - Per-prompt return values or catch-all so you can check all prompts at the end
