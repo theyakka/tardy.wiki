@@ -1,3 +1,14 @@
+# Whats a prompter? What does this do?
+
+Tardy allows you to capture information from your users via prompts within the terminal CLI. An example of what you would see is something like:
+
+```
+What is your name?:  John Smith
+Hello John Smith
+```
+
+The user sees a prompt asking `What is your name?:`, they enter their name and hit enter. The program then responds with a message `Hello John Smith` (or whatever name is provided). Tardy deals with the first parts: prompting for input and capturing it so you can use it in your application logic.
+
 # Whats Included?
 
 What can tardy do? Lots!
