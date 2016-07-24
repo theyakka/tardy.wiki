@@ -18,6 +18,10 @@ p.Prompt(tardy.SimplePrompt("What is your dog's name?", tardy.NotRequired, "Spot
 ```
 
 
+# SimpleSecurePrompt
+
+Same as `SimplePrompt` but anything that you type will be hidden.
+
 # YesNoPrompt
 
 The `YesNoPrompt` allows you to specify a `message` and retrieve a `boolean` value in return. Entry is restricted to a variety of acceptable yes or no values. A `hint` parameter allows you to define a string to instruct the user how to answer (e.g. `"Y/n"`).
