@@ -30,4 +30,4 @@ The display options (`Message` and `Hint`) and the `DefaultValue` are provided t
 
 The other parameters are configured so that the matching and failure logic lines up with the appropriate user experience.
 
-To dig deeper, take a look at the built-in `Prompt` configurations in the prompts.go file.
+To dig deeper, take a look at the built-in `Prompt` configurations in the [prompts.go](https://github.com/goposse/tardy/blob/master/prompts.go) file.
