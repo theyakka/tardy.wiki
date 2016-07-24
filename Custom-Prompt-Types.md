@@ -5,7 +5,8 @@ As a simple example we will run through through the built-in `YesNoPrompt`.
 The `Prompt` itself is defined pretty simply:
 
 ```go
-func YesNoPrompt(message string, hint string, required Optionality, defaultValue bool) Prompt
+func YesNoPrompt(message string, hint string, required Optionality, 
+    defaultValue bool) Prompt
 
 Prompt{
     Message:            message,
