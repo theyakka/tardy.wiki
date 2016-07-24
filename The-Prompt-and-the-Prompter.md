@@ -65,6 +65,7 @@ p.Do(
 )
 allValues := p.IndexedValues
 // do something with allValues
+// question1 result = allValues[0], etc
 ```
 
 # Prompt
