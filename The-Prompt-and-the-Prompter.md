@@ -72,6 +72,42 @@ Easy, right?
 
 # Prompt
 
+The `Prompt` is where the real configuration happens. Prompts should be looked at as being the instructions to the `Prompter`. They tell the `Prompter` what to do.
+
+So, what options / parameters are available?
+
+Option | Type | Description
+--- | --- | ---
+Message | `string` | Message that should be displayed to the user
+ValueHint | `string` | Short message providing instructions to the user. Should be < 20 chars ideally.
+SecureEntry | `bool` | Should the `Prompter` hide the user input while they type? Ideal for passwords.
+DefaultValue | `interface{}` | The default value to be returned if `NotRequired` and user enters nothing.
+Required | `Optionality` | Is a value entry required? Possible values = `Required` and `NotRequired`.
+RetryIfNoMatch | `bool` | If the validation of the entry fails, should the `Prompter` re-prompt for entry?
+FailIfNoMatch | `bool` | Should your validation fail if no match was found. *By default this flag does nothing, but provides you with a way to alter your logic if you want to vary up how you deal with bad matches*.
+CaseSensitiveMatch | `bool` | Should your validation logic use case sensitive comparisons to determine validity. *By default this flag does nothing, but provides you with a way to alter your logic*.
+
+For the most part these flags will be automatically taken into account by the `Prompter` when it evaluates your `Prompt` configuration. That said, some flags (as indicated above) must be taken into account by the `Prompt` validation logic in order to have any effect. 
+
+## Validation & Conversion 
+
+Prompts can provide validation and type conversion functions. Let's start with *validation*.
+
+The validation function looks like so:
+
+```go
+type PromptValueValidator func(*Prompt, string) (string, Validity)
+```
+
+This function takes a `string` value and will return a final `string` value and a `Validity` value. This allows you to check the value against your own logic, modify the output (if you want) and return a validation status to the `Prompter` in order to allow for retries, etc. It's a super useful function.
+
+Assuming your entries pass validation, there are times where you don't want to have to do value type conversions over and over (e.g.: YesNo values to `bool` values). This is where the value conversion function comes in handy. It looks like:
+
+```go
+type PromptValueConverter func(*Prompt, string) interface{}
+```
+
+Its a simple function that is run at the very end of the lifecycle and it takes the final validated string value and converts it to whatever you want via the custom conversion logic you provide.
 
 
 
