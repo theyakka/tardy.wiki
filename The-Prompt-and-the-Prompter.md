@@ -68,7 +68,10 @@ allValues := p.IndexedValues
 // question1 result = allValues[0], etc
 ```
 
+Easy, right?
+
 # Prompt
+
 
 
 
