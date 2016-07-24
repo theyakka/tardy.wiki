@@ -60,7 +60,9 @@ This function will execute a series of `Prompt` instances sequentially. Each pro
 **Example**
 
 ```go
-p.Do(question1, question2, question3)
+p.Do(
+  question1, question2, question3,
+)
 allValues := p.IndexedValues
 // do something with allValues
 ```
