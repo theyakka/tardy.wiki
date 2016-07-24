@@ -1,6 +1,6 @@
 Defining a custom prompt type is a simple as just creating a new `Prompt` instance and configuring the parameters to match your requirements.
 
-As a simple example we will run through through the built-in `YesNoPrompt`.
+As a simple example we will do a super quick run through through of the built-in `YesNoPrompt`.
 
 The `Prompt` itself is defined pretty simply:
 
