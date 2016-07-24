@@ -24,7 +24,7 @@ Same as `SimplePrompt` but anything that you type will be hidden.
 
 # YesNoPrompt
 
-The `YesNoPrompt` allows you to specify a `message` and retrieve a `boolean` value in return. Entry is restricted to a variety of acceptable yes or no values. A `hint` parameter allows you to define a string to instruct the user how to answer (e.g. `"Y/n"`).
+The `YesNoPrompt` allows you to specify a `message` and retrieve a `boolean` value in return. Entry is restricted to a variety of [acceptable](https://github.com/goposse/tardy/blob/master/prompts.go#L97) yes or no values. A `hint` parameter allows you to define a string to instruct the user how to answer (e.g. `"Y/n"`).
 
 ```go
 func YesNoPrompt(message string, hint string, required Optionality, 
